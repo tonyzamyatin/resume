@@ -12,3 +12,6 @@
 # Ignore images
 *.jpg
 *.png
+
+# Private build of the CV (contains phone number)
+resume_private.*
